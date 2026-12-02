@@ -75,6 +75,20 @@ export function Body() {
           </div>
         </div>
       </div>
+
+      <div className="res-bckground-img">
+        <div>
+          <img className="res-cake-img" src="sc-img.png" alt="" />
+        </div>
+        <div className="res-booking">Book a Online Table</div>
+        <div className="res-table">Reservation Choose Your Table</div>
+
+        <div>
+          <div>
+            <img src="bg-table.png" alt="" />
+          </div>
+        </div>
+      </div>
     </>
   );
 }
