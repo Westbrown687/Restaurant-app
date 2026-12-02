@@ -124,5 +124,64 @@ font-family: montserrat, arial;
 }
 .restaurant-special{
   background-image: url("cake.jpg");
-  min-height: 600px;
+  min-height: 800px;
+  display: flex;
+  flex-direction: column;
+padding-top: 100px;
+align-items: center;
 }
+
+.special-text{
+  font-family: montserrat, Arial;
+  font-size: 30px;
+  color: white;
+  font-weight:570;
+  letter-spacing: 2px;
+}
+.special-res{
+  font-family: montserrat, Arial;
+  font-size: 52px;
+  color: white;
+  font-weight: 700;
+  margin-bottom: 50px;
+}
+.header-img{
+  margin-top: 10px;
+  margin-bottom: 15px;
+}
+.menu-container{
+  display: flex;
+}
+
+.fish-con, .chicken-con, .soup-con, .salad-con{
+border: none;
+margin-left: 25px;
+height: 370px;
+width: 270px;
+background-color: white;
+border-radius: 15px;
+display: flex;
+align-items: center;
+flex-direction: column;
+}
+.mexican-text{
+  font-family: roboto, arial;
+  font-size: 18px;
+  color: #d60231;
+}
+.cream-text{
+  font-family: roboto, arial;
+  font-size: 18px;
+  font-weight: 500;
+  margin-top: 10px;
+  margin-bottom: 0;
+}
+.fish-img, .salad-img, .soup-img, .chicken-img{
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+.rating-img{
+  height: 55px;
+  width: 60px;
+}
+

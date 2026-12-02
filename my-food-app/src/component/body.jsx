@@ -41,7 +41,40 @@ export function Body() {
         </div>
       </div>
 
-      <div className="restaurant-special">hello</div>
+      <div className="restaurant-special">
+        <div>
+          <img className="header-img" src="sc-img.png" alt="" />
+        </div>
+        <div className="special-text">Special Today</div>
+        <div className="special-res">Restaurant With Special Foods</div>
+
+        <div className="menu-container">
+          <div className="fish-con">
+            <img className="fish-img" src="fish.jpg" alt="" />
+            <div className="mexican-text"> Mexican Food</div>
+            <div className="cream-text">Cream Chicken Chiladas</div>
+            <img className="rating-img" src="rating.png" alt="" />
+          </div>
+          <div className="chicken-con">
+            <img className="chicken-img" src="full-chicken.jpg" alt="" />
+            <div className="mexican-text"> Mexican Food</div>
+            <div className="cream-text">Cream Chicken Chiladas</div>
+            <img className="rating-img" src="rating.png" alt="" />
+          </div>
+          <div className="soup-con">
+            <img className="soup-img" src="soup.jpg" alt="" />{" "}
+            <div className="mexican-text"> Mexican Food</div>
+            <div className="cream-text">Cream Chicken Chiladas</div>
+            <img className="rating-img" src="rating.png" alt="" />
+          </div>
+          <div className="salad-con">
+            <img className="salad-img" src="shrimp-salad.jpg" alt="" />
+            <div className="mexican-text"> Mexican Food</div>
+            <div className="cream-text">Cream Chicken Chiladas</div>
+            <img className="rating-img" src="rating.png" alt="" />
+          </div>
+        </div>
+      </div>
     </>
   );
 }
